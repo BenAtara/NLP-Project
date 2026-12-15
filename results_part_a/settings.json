@@ -1,0 +1,79 @@
+{
+  "seed": 42,
+  "dataset": "heegyu/news-category-dataset",
+  "dataset_split": "train",
+  "dataset_path": null,
+  "glove_path": "embeddings\\glove.6B.300d.txt",
+  "grouping": "Option 3",
+  "validation_ratio": 0.15,
+  "test_ratio": 0.15,
+  "min_freq": 5,
+  "max_length": 70,
+  "max_epochs": 5,
+  "patience": 2,
+  "grad_clip": 1.0,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "experiments": [
+    {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "model_type": "LSTM",
+      "name": "LSTM_baseline"
+    },
+    {
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "model_type": "LSTM",
+      "name": "LSTM_larger_hidden"
+    },
+    {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.4,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "model_type": "LSTM",
+      "name": "LSTM_higher_dropout"
+    },
+    {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "model_type": "GRU",
+      "name": "GRU_baseline"
+    },
+    {
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "model_type": "GRU",
+      "name": "GRU_larger_hidden"
+    },
+    {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.4,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "model_type": "GRU",
+      "name": "GRU_higher_dropout"
+    }
+  ]
+}
