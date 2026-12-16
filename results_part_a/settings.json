@@ -9,7 +9,7 @@
   "test_ratio": 0.15,
   "min_freq": 5,
   "max_length": 70,
-  "max_epochs": 5,
+  "max_epochs": 20,
   "patience": 2,
   "grad_clip": 1.0,
   "device": "cuda",
