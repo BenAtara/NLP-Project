@@ -1,0 +1,10 @@
+{
+  "hidden_size": 128,
+  "num_layers": 1,
+  "dropout": 0.4,
+  "lr": 0.001,
+  "batch_size": 128,
+  "weighted_loss": false,
+  "name": "LSTM_reference",
+  "model_type": "LSTM"
+}

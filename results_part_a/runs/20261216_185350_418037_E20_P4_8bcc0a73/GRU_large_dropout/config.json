@@ -1,0 +1,10 @@
+{
+  "hidden_size": 256,
+  "num_layers": 1,
+  "dropout": 0.4,
+  "lr": 0.001,
+  "batch_size": 128,
+  "weighted_loss": false,
+  "name": "GRU_large_dropout",
+  "model_type": "GRU"
+}

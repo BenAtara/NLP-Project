@@ -1,0 +1,85 @@
+{
+  "seed": 42,
+  "dataset": "heegyu/news-category-dataset",
+  "dataset_split": "train",
+  "dataset_path": null,
+  "glove_path": "embeddings\\glove.6B.300d.txt",
+  "grouping": "Option 3",
+  "validation_ratio": 0.15,
+  "test_ratio": 0.15,
+  "min_freq": 5,
+  "max_length": 70,
+  "embedding_dim": 300,
+  "max_epochs": 20,
+  "patience": 4,
+  "grad_clip": 1.0,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "train_samples": 145330,
+  "validation_samples": 31142,
+  "test_samples": 31142,
+  "vocabulary_size": 29236,
+  "run_test_evaluation": false,
+  "experiments": [
+    {
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "name": "GRU_reference",
+      "model_type": "GRU"
+    },
+    {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.4,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "name": "LSTM_reference",
+      "model_type": "LSTM"
+    },
+    {
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.4,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "name": "GRU_large_dropout",
+      "model_type": "GRU"
+    },
+    {
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": true,
+      "name": "GRU_weighted",
+      "model_type": "GRU"
+    },
+    {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.4,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weighted_loss": true,
+      "name": "LSTM_weighted",
+      "model_type": "LSTM"
+    },
+    {
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "lr": 0.0005,
+      "batch_size": 128,
+      "weighted_loss": false,
+      "name": "GRU_lower_lr",
+      "model_type": "GRU"
+    }
+  ]
+}

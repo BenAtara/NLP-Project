@@ -1,0 +1,2 @@
+hidden_size,num_layers,dropout,lr,batch_size,weighted_loss,name,model_type,Total parameters,Trainable parameters,best_epoch,epochs_run,val_accuracy,val_macro_f1,val_loss,training_seconds
+256,1,0.2,0.001,128,False,GRU_reference,GRU,9395500,624700,6,10,0.7552822554749213,0.712409540593396,0.7184154688603814,180.9196954999934
