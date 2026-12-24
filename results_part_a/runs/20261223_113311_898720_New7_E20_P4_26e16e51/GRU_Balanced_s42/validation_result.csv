@@ -1,0 +1,2 @@
+name,model_type,hidden_size,num_layers,dropout,lr,batch_size,weighted_loss,sampling,sample_seed,Total parameters,Trainable parameters,best_epoch,epochs_run,val_accuracy,val_macro_f1,val_loss,training_seconds,training_samples
+GRU_Balanced_s42,GRU,256,1,0.4,0.001,128,False,Balanced,42,9412043,627443,9,13,0.7368573171906613,0.6868693373016093,0.7708189489065159,55.3561492000008,40999

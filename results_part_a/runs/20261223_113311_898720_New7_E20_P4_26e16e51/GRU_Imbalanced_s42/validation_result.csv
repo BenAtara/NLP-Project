@@ -1,0 +1,2 @@
+name,model_type,hidden_size,num_layers,dropout,lr,batch_size,weighted_loss,sampling,sample_seed,Total parameters,Trainable parameters,best_epoch,epochs_run,val_accuracy,val_macro_f1,val_loss,training_seconds,training_samples
+GRU_Imbalanced_s42,GRU,256,1,0.4,0.001,128,False,Imbalanced,42,9412043,627443,14,18,0.7576030058768747,0.6972702544244263,0.7659515348517936,67.32867869999609,40999

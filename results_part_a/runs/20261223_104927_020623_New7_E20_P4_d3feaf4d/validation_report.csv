@@ -1,0 +1,2 @@
+﻿model,split,accuracy,macro_f1,loss
+GRU_new7,validation,0.783037348662449,0.7253549214125699,0.6423123992501517

@@ -1,0 +1,3 @@
+﻿name,model_type,hidden_size,num_layers,dropout,lr,batch_size,weighted_loss,alpha,Total parameters,Trainable parameters,best_epoch,epochs_run,val_accuracy,val_macro_f1,val_loss,training_seconds,Train Macro F1,F1 Gap (pp)
+GRU_weighted_alpha_0.25,GRU,256,1,0.4,0.001,128,True,0.25,9412043,627443,11,15,0.753428176884293,0.7073512712661502,0.7082688961190148,307.18174400000134,0.7363453498910386,2.8994078624888453
+GRU_weighted_alpha_0.5,GRU,256,1,0.4,0.001,128,True,0.5,9412043,627443,11,15,0.753428176884293,0.7073512712661502,0.7082688961190148,322.1668975000066,0.7363453498910386,2.8994078624888453

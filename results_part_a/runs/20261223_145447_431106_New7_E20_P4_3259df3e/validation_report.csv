@@ -1,0 +1,2 @@
+﻿model,split,accuracy,macro_f1,loss
+GRU_weighted_alpha_0.25,validation,0.753428176884293,0.7073512712661502,0.7082690914368271

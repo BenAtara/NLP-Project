@@ -1,0 +1,3 @@
+﻿Grouping,Within Group Similarity,Between Groups Similarity,Separation Gap,Within pairs,Between pairs
+Original - 8 Groups,0.4070309576610942,0.3008607664074133,0.10617019125368088,104,757
+New - 7 Groups,0.42172734351547814,0.2973631416442736,0.12436420187120456,113,748
