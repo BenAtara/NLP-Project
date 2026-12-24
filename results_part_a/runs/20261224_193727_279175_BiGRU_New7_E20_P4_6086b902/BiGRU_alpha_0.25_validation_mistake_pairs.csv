@@ -1,0 +1,43 @@
+﻿merged_category,predicted_category,Errors,Share of true class (%)
+"Politics, News & Media",Society & Identity,422,5.3431248417320845
+Society & Identity,"Entertainment, Culture & Sports",394,12.251243781094526
+"Politics, News & Media","Entertainment, Culture & Sports",383,4.849328944036465
+Society & Identity,"Politics, News & Media",372,11.567164179104477
+Society & Identity,"Health, Family & Wellbeing",362,11.256218905472636
+"Entertainment, Culture & Sports","Politics, News & Media",301,5.613577023498695
+"Entertainment, Culture & Sports","Health, Family & Wellbeing",299,5.576277508392391
+"Entertainment, Culture & Sports",Society & Identity,294,5.483028720626632
+Lifestyle & Travel,"Health, Family & Wellbeing",258,5.009708737864078
+"Health, Family & Wellbeing",Lifestyle & Travel,256,3.7641523305396265
+Lifestyle & Travel,"Entertainment, Culture & Sports",256,4.970873786407767
+"Entertainment, Culture & Sports",Lifestyle & Travel,241,4.494591570309586
+"Health, Family & Wellbeing","Entertainment, Culture & Sports",203,2.9848551683575946
+"Politics, News & Media","Health, Family & Wellbeing",175,2.215750822993163
+"Business, Finance & Technology","Health, Family & Wellbeing",173,11.825017088174983
+"Business, Finance & Technology","Politics, News & Media",171,11.688311688311689
+"Science, Environment & Education","Politics, News & Media",169,13.530824659727783
+"Politics, News & Media","Science, Environment & Education",156,1.9751835907824766
+"Health, Family & Wellbeing",Society & Identity,152,2.2349654462579034
+"Politics, News & Media","Business, Finance & Technology",152,1.92453785768549
+"Health, Family & Wellbeing","Business, Finance & Technology",135,1.985002205558006
+"Science, Environment & Education","Health, Family & Wellbeing",127,10.168134507606085
+"Health, Family & Wellbeing","Politics, News & Media",117,1.7203352448169387
+"Entertainment, Culture & Sports","Science, Environment & Education",112,2.088772845953003
+"Science, Environment & Education","Entertainment, Culture & Sports",101,8.086469175340273
+"Health, Family & Wellbeing","Science, Environment & Education",100,1.4703720041170416
+Society & Identity,Lifestyle & Travel,92,2.8606965174129355
+Society & Identity,"Business, Finance & Technology",80,2.487562189054726
+"Entertainment, Culture & Sports","Business, Finance & Technology",75,1.3987318164863858
+Society & Identity,"Science, Environment & Education",73,2.2699004975124377
+Lifestyle & Travel,"Politics, News & Media",67,1.3009708737864079
+"Business, Finance & Technology",Lifestyle & Travel,67,4.579630895420369
+Lifestyle & Travel,"Business, Finance & Technology",59,1.145631067961165
+Lifestyle & Travel,"Science, Environment & Education",54,1.0485436893203883
+"Business, Finance & Technology","Entertainment, Culture & Sports",51,3.4859876965140124
+Lifestyle & Travel,Society & Identity,51,0.9902912621359223
+"Politics, News & Media",Lifestyle & Travel,48,0.6077487971638389
+"Science, Environment & Education","Business, Finance & Technology",44,3.522818254603683
+"Science, Environment & Education",Society & Identity,44,3.522818254603683
+"Science, Environment & Education",Lifestyle & Travel,42,3.362690152121697
+"Business, Finance & Technology","Science, Environment & Education",41,2.802460697197539
+"Business, Finance & Technology",Society & Identity,38,2.5974025974025974

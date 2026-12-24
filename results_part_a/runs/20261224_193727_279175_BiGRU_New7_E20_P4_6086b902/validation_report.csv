@@ -1,0 +1,2 @@
+﻿model,split,accuracy,macro_f1,loss
+BiGRU_alpha_0.25,validation,0.78139953113459,0.7268494257652597,0.6419841910695755

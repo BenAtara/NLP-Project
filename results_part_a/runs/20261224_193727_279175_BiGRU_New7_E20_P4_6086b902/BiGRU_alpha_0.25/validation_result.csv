@@ -1,0 +1,2 @@
+name,model_type,hidden_size,num_layers,dropout,lr,batch_size,weighted_loss,alpha,Total parameters,Trainable parameters,best_epoch,epochs_run,val_accuracy,val_macro_f1,val_loss,training_seconds
+BiGRU_alpha_0.25,BiGRU,256,1,0.4,0.001,128,True,0.25,9842379,1057779,9,13,0.78139953113459,0.7268494257652597,0.6419842028886605,255.19899380000425
