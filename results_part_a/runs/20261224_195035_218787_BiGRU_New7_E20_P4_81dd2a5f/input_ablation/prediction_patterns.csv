@@ -1,0 +1,9 @@
+Pattern,Samples,Percentage (%)
+All correct,14119,50.23840022772559
+Only full correct,674,2.39823512667236
+Only headline correct,991,3.5261884429262738
+Only description correct,1020,3.6293766011955593
+Full and headline correct,4963,17.659407913464275
+Full and description correct,2540,9.037859379447767
+Headline and description correct but full wrong,215,0.7650156561343581
+All wrong,3582,12.745516652433816

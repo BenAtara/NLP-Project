@@ -1,0 +1,5 @@
+Effect,Samples,Percentage (%)
+Description fixes headline prediction,3214,11.436094506120126
+Description harms headline prediction,1206,4.291204099060632
+Headline fixes description prediction,5637,20.057643040136636
+Headline harms description prediction,1235,4.394392257329917
